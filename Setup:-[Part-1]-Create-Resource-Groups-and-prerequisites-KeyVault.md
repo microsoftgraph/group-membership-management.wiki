@@ -7,7 +7,7 @@ GMM logically separates the resources it uses into three groups.
 -   data
 -   compute
 
-The naming convention for the resource groups is `<SolutionAbbreviation>`-`<ResourceGroupName>`-`<EnvironmentAbbreviation>`, i.e gmm-data-ua, gmm-data-prod, gmm-compute-prod.
+The naming convention for the resource groups is `<SolutionAbbreviation>-<ResourceGroupName>-<EnvironmentAbbreviation>`, i.e gmm-data-ua, gmm-data-prod, gmm-compute-prod.
 
 A PowerShell script has been provided to create the resource groups, see section `'Resource Groups and prereqs keyvault creation script'`.
 
@@ -26,12 +26,12 @@ We recommend trying to use a unique `<SolutionAbbreviation>` name, some resource
 ## Prereqs keyvault
 
 Each resource group will have a corresponding keyvault; The naming convention for the keyvault is the same as the resource groups.
-In this step we are going to create only the `<SolutionAbbreviation>`-prereqs-`<EnvironmentAbbreviation>` keyvault since it needs to be populated before deploying the ARM templates. The keyvault must be created under the corresponding resource group, in this case `<SolutionAbbreviation>`-prereqs-`<EnvironmentAbbreviation>` resource group.
+In this step we are going to create only the `<SolutionAbbreviation>-prereqs-<EnvironmentAbbreviation>` keyvault since it needs to be populated before deploying the ARM templates. The keyvault must be created under the corresponding resource group, in this case `<SolutionAbbreviation>-prereqs-<EnvironmentAbbreviation>` resource group.
 
 These two keyvaults are created by the ARM templates, so no action is needed for these two.
 
--   `<SolutionAbbreviation>`-data-`<EnvironmentAbbreviation>`
--   `<SolutionAbbreviation>`-compute-`<EnvironmentAbbreviation>`
+-   `<SolutionAbbreviation>-data-<EnvironmentAbbreviation>`
+-   `<SolutionAbbreviation>-compute-<EnvironmentAbbreviation>`
 
 ## Resource Groups and prereqs keyvault creation script
 
