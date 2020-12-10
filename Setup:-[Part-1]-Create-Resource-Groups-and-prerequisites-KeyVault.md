@@ -1,4 +1,4 @@
-# Create Resource Groups and prereqs keyvault
+# Create Resource Groups and prerequisites (prereqs) keyvault
 ## Resource groups
 
 GMM logically separates the resources it uses into three groups.
