@@ -1,0 +1,1 @@
+On the initial release phase of GMM on GitHub the team will be refining our internal processes to handle contributions from the community, with that being said, initially we won't be taking contributions but we will let you know as soon as we are ready to do so.
