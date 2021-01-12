@@ -1,4 +1,4 @@
-**# Group Membership Management (GMM) tool Overview**
+## **Group Membership Management (GMM) tool Overview**
 
 ## **Why use the GMM tool?**
 Organizations routinely use groups with large number of members for executive communications, company townhalls and other collaboration scenarios. Keeping the membership rosters of such groups current is critical to ensure the right audience is included. 
