@@ -35,7 +35,8 @@ This is a .NET service that generates a parent group membership roster by regula
 1. From then on, GMM periodically runs at specified intervals, set by the admin, to keep the membership current with the membership changes on the source groups.
 
 ## Architecture
-
+[Link to architecture diagram](https://github.com/microsoftgraph/group-membership-management/blob/master/Documentation/EArch-external.jpg)
+![GMM Architecture](https://github.com/microsoftgraph/group-membership-management/blob/master/Documentation/EArch-external.jpg)
 
 
 ## What is the support for this tool?
