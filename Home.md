@@ -33,7 +33,10 @@ This is a .NET service that generates a parent group membership roster by regula
 1. > Destination group: “North America Sales Comms”
 1. IT admin kicks off the onboarding sync for “North America Sales Comms” group and GMM generates the membership list based on the source groups’ memberships at the time of execution.
 1. From then on, GMM periodically runs at specified intervals, set by the admin, to keep the membership current with the membership changes on the source groups.
+
 ## Architecture
+
+
 
 ## What is the support for this tool?
 At Microsoft, the tool is extensively used by department chiefs of staff for the typical use cases mentioned above. The groups are anywhere between few hundred to tens of thousands of members pulling in from multiple security groups nested several levels deep.
