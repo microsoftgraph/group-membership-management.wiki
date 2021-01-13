@@ -44,7 +44,7 @@ This is a .NET service that generates a parent group membership roster by regula
 ## What is the support for this tool?
 At Microsoft, the tool is extensively used by department chiefs of staff for the typical use cases mentioned above. The groups are anywhere between few hundred to tens of thousands of members pulling in from multiple security groups nested several levels deep.
 
-The tool is being shared as an open-source project in the hopes of helping with similar opportunities in your organization. The solution is provided “as-is” and Microsoft is not providing additional support, but the GMM Support team will be watching the forum and answering any questions you may have with the installation/set up or use of the tool. Do let us know your feedback. What are the scenarios the tool helped you with? What improvements would you like to see? Looking forward to hearing from you! 
+The tool is being shared as an open-source project in the hopes of helping with similar opportunities in your organization. **The solution is provided “as-is” and Microsoft is not providing additional support**. Code contributions are not being accepted at this point, but there are plans to allow code contributions in the near future. The GMM Support team will be watching the forum and answering any questions you may have with the installation/set up or use of the tool. Do let us know your feedback. What are the scenarios the tool helped you with? What improvements would you like to see? Looking forward to hearing from you! 
 
 ## FAQ
 Q: How will the destination group roster show in the group?
