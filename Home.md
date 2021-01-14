@@ -17,7 +17,7 @@ This is a .NET service that generates a parent group membership roster by regula
 **## Tool capabilities**
 * Provide as input: 
 * > Source group(s). These can be nested several levels deep.
-* > Destination group (Microsoft 365 Group or AAD-mastered Security Group)
+* > Destination group (Microsoft 365 Group)
 * > Frequency of sync (as set by the Tenant admin)
 * Outcome:
 * > Flat list membership of the destination group kept in sync with the aggregated membership from source groups Note: Membership changes to the destination group outside of the tool are overwritten by the tool. Membership changes need to be made to the source groups for them to persist.     
@@ -57,9 +57,6 @@ A: No, GMM tool does not have any logic to implement restrictions around Group p
 
 Q: Will the tool work with on-premise security groups as source groups?
 A: Yes, if the on-premise security groups are synced to AAD, they can be used as source groups in GMM. 
-
-Q: Will the tool work with on-premise security groups as destination groups?
-A: Yes, as long as the security groups are mastered in AAD. If not, they cannot be used as the destination group. This is because, the tool requires GMM App ID to be added as owner of the destination group in AAD. Since the owner of an on-premise security group is not synced to AAD it cannot be used as a destination group.
 
 Q: Would a member know that the group they were added to is being managed by GMM?
 A: There is no indication to the end user that a group’s membership is being managed by GMM. A member added to the group may be confused as to why they were added to a group they did not join. The group owner would need to manage the communication around this.
