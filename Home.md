@@ -9,6 +9,8 @@ We want to share with you a tool that we have developed and used at Microsoft wh
 ## **Introducing the GMM tool**
 This is a .NET service that generates a parent group membership roster by regularly synchronizing it with memberships from specified Security or Microsoft 365 groups. Deploying the tool requires experience in building, deploying, and managing Azure services. Group owners can then work with the admins to help manage the membership of their groups. 
 
+**Note:** GMM tool does NOT have any logic to implement restrictions around Group policies (private, hidden membership, guest access restrictions etc) or IB policies. Admins can check if IB policy is enabled using cmdlet Get-InformationBarrierPolicy.
+
 ## **Pre-Requisites**
 * Azure subscription - The tool is based on .Net, Azure Functions and Azure Table Storage. All of these are requirements and must be deployed onto the Azure subscription.
 * PowerShell v5.1 or later
