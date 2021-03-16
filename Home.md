@@ -16,7 +16,8 @@ This is a .NET service that generates a parent group membership roster by regula
 * PowerShell v5.1 or later
 * Access to Azure DevOps Repository and Pipelines
 * Visual Studio Community, Professional or Enterprise Edition(s) or Visual Studio Code
-**## Tool capabilities**
+
+## Tool capabilities**
 * Provide as input: 
 * > Source group(s). These can be nested several levels deep.
 * > Destination group (Microsoft 365 Group)
