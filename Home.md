@@ -73,6 +73,4 @@ A: GMM only maintains the members of the group and not owners. It is up to the G
 
 Q: What reporting is available?
 A: There are no reports that track what members are added or removed to ensure privacy. The quantity of changes are logged in Log Analytics. AppInsights is used to track exceptions and server usage information.
-Q: Is there a demo of the tool?
-A: Link to Sep 2020 Ignite demo.
  
