@@ -52,6 +52,7 @@ The tool is being shared as an open-source project in the hopes of helping with 
 ## FAQ
 Q: How will the destination group roster show in the group?
 A: The membership on the destination Microsoft 365 Group shows a flat list of members pulled in from all the source groups.
+
 Q: Can I use security groups and DLs/DGs as source groups
 A: Yes, as long as they are mastered or synced to AAD, they can be used as source groups
 
