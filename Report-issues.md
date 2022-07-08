@@ -1,1 +1,0 @@
-If you would like to report an issue with GMM please do so through the [Issues](https://github.com/microsoftgraph/group-membership-management/issues) tab, GMM team will evaluate each report and prioritize accordingly.
